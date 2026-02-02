@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
   # Video Editor Portfolio Website (Community)
 
@@ -9,3 +10,6 @@
 
   Run `npm run dev` to start the development server.
   
+=======
+hi
+>>>>>>> 947a20cc9e197a94ba784a3594702efa4dd70783
